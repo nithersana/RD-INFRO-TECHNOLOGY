@@ -1,0 +1,9 @@
+Order_ID,Customer,Product,Quantity,Price,Total_Sales,Revenue,Product_Category
+101,Anu,Laptop,1,50000.0,50000.0,50000.0,Electronics
+102,Priya,Mobile,2,15000.0,30000.0,30000.0,Electronics
+103,Kavya,Tablet,1,20000.0,20000.0,20000.0,Electronics
+104,Divya,Laptop,1,50000.0,50000.0,50000.0,Electronics
+105,Unknown,Headphones,3,2000.0,6000.0,6000.0,Accessories
+106,Sara,Mobile,1,15000.0,15000.0,15000.0,Electronics
+107,Nisha,Tablet,2,20000.0,40000.0,40000.0,Electronics
+108,Meena,Laptop,1,50000.0,50000.0,50000.0,Electronics
