@@ -1,0 +1,11 @@
+
+Order_ID,Customer,Product,Quantity,Price
+101,Anu,Laptop,1,50000
+102,Priya,Mobile,2,15000
+103,Kavya,Tablet,,20000
+104,Divya,Laptop,1,50000
+102,Priya,Mobile,2,15000
+105,,Headphones,3,2000
+106,Sara,Mobile,-1,15000
+107,Nisha,Tablet,2,
+108,Meena,Laptop,1,50000
